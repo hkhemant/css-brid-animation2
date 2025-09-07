@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brid animation</title>
+    <style>
+        .box{
+            width: 120px;
+            height: 182px;
+            background-image: url(./img/2.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            animation: brid;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+            animation-timing-function: steps(9);
+        }
+        @keyframes brid {
+            0%{
+                background-position: -0px 0px;
+
+            }
+            100%{
+                background-position: -1135px 0px;
+            }
+           
+        }
+            .bridcontener{
+                position: relative;
+                animation-name: bridcont;
+                animation-duration: 10s;
+                animation-timing-function: linear;
+                position: relative;
+            }
+            @keyframes birdcont {
+                from{
+                    left: 0%;
+                }
+                to{
+                    left: 100%;                    
+                }
+            }
+    </style>
+</head>
+<body>
+    <div class="bridcontener">
+        <div class="box"></div>
+    </div>
+</body>
+</html>
